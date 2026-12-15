@@ -5,31 +5,33 @@ title: "Esteban Primost"
 
 # Esteban Primost
 
-I’m Esteban, a Computer Systems Engineer with 15+ years of experience building and scaling software products. In recent years, I’ve worked as a Senior JavaScript Engineer and Team Lead, specializing in Node.js and React, and collaborating closely with product, design, and engineering teams.
+[esteban.primost@gmail.com](mailto:esteban.primost@gmail.com) [GitHub](https://github.com/estebanprimost) [LinkedIn](https://www.linkedin.com/in/estebanprimost) <a href="/Esteban%20Primost.pdf?v=20261214" download="Esteban Primost.pdf">Download resume</a>
 
-I’m particularly interested in **Product Engineer**, **Founding Engineer**, or **Full Stack Engineer** roles, where I can take ownership across the stack and contribute to shaping products from early ideas to real-world impact.
+I’m a software engineer based in Argentina with 15+ years of experience. At Dionti, I lead a team building computer vision software that works offline in moving vehicles. I also co-founded Kramma, where we help safety consultants train workers across multiple companies. My day-to-day stack is TypeScript, Node.js, React and Python.
 
-Let’s build great products.
-
-[Download resume](./Esteban%20Primost.pdf)
-
-## Contact
-
-- esteban.primost@gmail.com
-
-- [Website](https://estebanprimost.github.io)
-
-- [geut](https://www.geutstudio.com/team/esteban)
-
-- [GitHub](https://github.com/estebanprimost) ⋅
-  [LinkedIn](https://www.linkedin.com/in/estebanprimost) ⋅
-  [Discord](https://discordapp.com/users/600736334403076126) ⋅
-  [X](https://X.com/estebanprimost) ⋅
-  [Instagram](https://www.instagram.com/estebanprimost)
+I’m open to remote work as a **Forward Deployed Engineer**, **Senior Software Engineer** or **Tech Lead**. I like working directly with customers and staying involved from the first conversation through deployment and support.
 
 ## Work & Projects
 
-A summary of my most recent roles, projects, and the technologies I've worked with.
+### [Dionti](https://www.dionti.com/)
+
+**Tech Lead** · January 2026 – Present
+
+I lead engineering at Dionti, an urban mobility platform incubated by [Julasoft](https://www.julasoft.com/). We use **ONNX Runtime** to process images offline in moving vehicles and sync results when connectivity returns. I also use AI in our development and code review workflows.
+
+Python · Django · ONNX Runtime · PostgreSQL · React · WebRTC
+
+---
+
+### [Kramma](https://kramma.com.ar/)
+
+**Co-founder & CTO** · June 2026 – Present
+
+I designed **Kramma Capacitaciones** so safety consultants can reuse courses across clients while keeping each company’s training records separate. I also designed the **Profesionales** directory and built both the public website and **Studio**, a local AI-assisted video editor.
+
+TypeScript · Bun · React · TanStack Start · Elysia · PostgreSQL · Astro · FFmpeg
+
+---
 
 ### [geut](https://geutstudio.com)
 
@@ -203,3 +205,7 @@ Below is a selection of key conferences, meetups, and collaborative events where
 
 - [LaPlataJS Meetups](https://laplatajs.github.io/meetups) — La Plata, Argentina · October 2016  
   Talk and workshop: _Introduction to GraphQL_ and first hands-on experience with the technology.
+
+## More links
+
+[Website](https://estebanprimost.github.io) · [geut](https://www.geutstudio.com/team/esteban) · [Discord](https://discordapp.com/users/600736334403076126) · [X](https://X.com/estebanprimost) · [Instagram](https://www.instagram.com/estebanprimost)
